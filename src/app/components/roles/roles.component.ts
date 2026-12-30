@@ -28,7 +28,7 @@ export class RolesComponent implements OnInit {
   }
 
   getAllRoles() {
-    this.http.get<APIResponseModel>("https://freeapi.miniprojectideas.com/api/ClientStrive/GetAllRoles").subscribe((res:APIResponseModel)=>{     // using subscribe to catch the data
+    this.http.get<APIResponseModel>("https://api.freeprojectapi.com/api/ClientStrive/GetAllRoles").subscribe((res:APIResponseModel)=>{     // using subscribe to catch the data
       this.roleList = res.data;
     })
   }
