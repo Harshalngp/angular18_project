@@ -5,11 +5,10 @@ import { ClientService } from '../../services/client.service';
 import { APIResponseModel } from '../../model/interface/role';
 
 @Component({
-  selector: 'app-client',
-  standalone: true,
-  imports: [FormsModule],
-  templateUrl: './client.component.html',
-  styleUrl: './client.component.css'
+    selector: 'app-client',
+    imports: [FormsModule],
+    templateUrl: './client.component.html',
+    styleUrl: './client.component.css'
 })
 export class ClientComponent implements OnInit {
 
